@@ -1,0 +1,12 @@
+{"tx": "T-3131", "podiya": "pochatok", "delty": {"U1": -200, "U2": 150, "U3": 50}}
+{"tx": "T-3131", "podiya": "rishennia", "rishennia": "zafiksovano"}
+{"tx": "T-3131", "podiya": "kinets"}
+{"tx": "T-e395", "podiya": "pochatok", "delty": {"U1": -5000, "U2": 3750, "U3": 1250}}
+{"tx": "T-e395", "podiya": "rishennia", "rishennia": "skasovano"}
+{"tx": "T-e395", "podiya": "kinets"}
+{"tx": "T-0b53", "podiya": "pochatok", "delty": {"U1": -200, "U2": 150, "U3": 50}}
+{"tx": "T-0b53", "podiya": "rishennia", "rishennia": "skasovano"}
+{"tx": "T-0b53", "podiya": "kinets"}
+{"tx": "T-9350", "podiya": "pochatok", "delty": {"U1": -200, "U2": 150, "U3": 50}}
+{"tx": "T-9350", "podiya": "rishennia", "rishennia": "zafiksovano"}
+{"tx": "T-9350", "podiya": "kinets"}

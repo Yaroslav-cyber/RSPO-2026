@@ -1,0 +1,6 @@
+{"tx": "T-3131", "podiya": "gotovyi", "delta": -200, "chas": 1797507703.5746472}
+{"tx": "T-3131", "podiya": "zafiksovano", "delta": -200, "chas": 1797507703.6066787}
+{"tx": "T-0b53", "podiya": "gotovyi", "delta": -200, "chas": 1797508018.6621695}
+{"tx": "T-0b53", "podiya": "skasovano", "delta": -200, "chas": 1797508174.576455}
+{"tx": "T-9350", "podiya": "gotovyi", "delta": -200, "chas": 1797508228.6916676}
+{"tx": "T-9350", "podiya": "zafiksovano", "delta": -200, "chas": 1797508228.7211437}
